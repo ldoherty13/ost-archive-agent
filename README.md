@@ -93,8 +93,8 @@ python db\embed_tracks.py
 - [x] Assignment 0: environment, GCP project, budget alert, Docker, repo
 - [x] Assignment 1: schema, tag taxonomy, validated ingestion, 59-track catalog
 - [x] Assignment 2: embeddings, HNSW index, hybrid search, eval harness
-- [ ] Assignment 3: MCP server for catalog search
-- [ ] Assignment 4: MCP server for external music metadata, entity resolution
+- [x] Assignment 3: MCP server for catalog search
+- [x] Assignment 4: MCP server for external music metadata, entity resolution
 - [ ] Assignment 5: ADK agent with human-in-the-loop playlist approval
 - [ ] Assignment 6: React front end with streaming responses
 - [ ] Assignment 7: Cloud Run deployment, CI/CD, tracing
