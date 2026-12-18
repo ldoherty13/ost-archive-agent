@@ -1,4 +1,4 @@
-# Anime OST Archive Agent
+# Music OST Archive Agent
 
 A semantic music catalog and (soon) an AI agent for exploring anime, game, vocaloid, and hyperpop soundtracks. Ask for "chaotic hyperpop with rap verses" or "something dreamy to fall asleep to" and get ranked tracks, filtered by tag, language, or work.
 
