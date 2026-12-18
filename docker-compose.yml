@@ -1,0 +1,15 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: ost-db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: ost
+    ports:
+      - "5432:5432"
+    volumes:
+      - ost_pgdata:/var/lib/postgresql/data
+
+volumes:
+  ost_pgdata:
